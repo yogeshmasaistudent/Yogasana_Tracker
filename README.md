@@ -9,7 +9,7 @@
 
 🔗 **Live Demo**: [Yogasana Tracker](https://cerulean-concha-368de4.netlify.app)
 
-📂 **GitHub Repository**: [View on GitHub](https://github.com/cadetvivek/yogasana.git)
+📂 **GitHub Repository**: [View on GitHub](https://github.com/yogeshmasaistudent/Yogasana_Tracker)
 
 📽 **Project Slideshow**: [Google Slides](https://docs.google.com/presentation/d/1OYW8oWCsa2KFnZNk6rUPHcXz1CAU03OlDOK4ppiDMZ4/edit?usp=sharing)
 
@@ -67,7 +67,7 @@
 ### **Steps to Run Locally**
 
 # Clone the repository
-git clone https://github.com/cadetvivek/yogasana.git
+git clone https://github.com/yogeshmasaistudent/Yogasana_Tracker.git
 cd yogasana
 
 # Install dependencies
@@ -83,7 +83,7 @@ npm run dev
 ## 📮 Contact & Contributions
 🤝 **Contributions are welcome!** Feel free to open an issue or submit a pull request.
 
-📩 **For inquiries:** [kushwahvivek805@gmail.com](mailto:kushwahvivek805@gmail.com)
+📩 **For inquiries:** [kushawahyogesh93@gmail.com](mailto:kushawahyogesh93@gmail.com)
 
 ⭐ If you find this project helpful, **star this repo!**
 
@@ -96,7 +96,7 @@ mendations
 
 ---
 
-Made with ❤️ by [Vivek Kushwah](https://github.com/cadetvivek) ✨
+Made with ❤️ by [Yogesh kushwah](https://github.com/yogeshmasaistudent) ✨
 
 ![Screenshot (1755)](https://github.com/user-attachments/assets/d99df833-3ce2-4a88-b927-e1deb3654ef4)
 ![Screenshot (1756)](https://github.com/user-attachments/assets/ddf85555-169d-4e31-84ce-22e7e5cc5ff3)
