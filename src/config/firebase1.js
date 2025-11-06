@@ -5,15 +5,27 @@ import { getAuth } from 'firebase/auth';
 
 
 // Your web app's Firebase configuration
+// const firebaseConfig = {
+//   apiKey: "AIzaSyAAAXgi4kLzfJlz_OxVy94CZmDjHnSrk0M",
+//   authDomain: "yoga1-3d95c.firebaseapp.com",
+//   projectId: "yoga1-3d95c",
+//   storageBucket: "yoga1-3d95c.firebasestorage.app",
+//   messagingSenderId: "397693250120",
+//   appId: "1:397693250120:web:b0ba696d6b4c3f57b2867d",
+//   databaseURL: "https://yoga1-3d95c-default-rtdb.firebaseio.com/"
+// };
+
 const firebaseConfig = {
-  apiKey: "AIzaSyAAAXgi4kLzfJlz_OxVy94CZmDjHnSrk0M",
-  authDomain: "yoga1-3d95c.firebaseapp.com",
-  projectId: "yoga1-3d95c",
-  storageBucket: "yoga1-3d95c.firebasestorage.app",
-  messagingSenderId: "397693250120",
-  appId: "1:397693250120:web:b0ba696d6b4c3f57b2867d",
-  databaseURL: "https://yoga1-3d95c-default-rtdb.firebaseio.com/"
+  apiKey: "AIzaSyACjFi9r1i-icpVPaxhWXB5wW5G_IXRwKA",
+  authDomain: "yogasan-9703e.firebaseapp.com",
+  projectId: "yogasan-9703e",
+  storageBucket: "yogasan-9703e.firebasestorage.app",
+  messagingSenderId: "525951185037",
+  appId: "1:525951185037:web:2ed1cfa2f328905b9672c4",
+  measurementId: "G-6DLYQT0K8K",
+ databaseURL: "https://yogasan-9703e-default-rtdb.firebaseio.com/"
 };
+
 
 // Instead of directly initializing, check if an app already exists
 let firebaseApp;
